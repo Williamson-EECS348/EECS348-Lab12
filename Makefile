@@ -20,7 +20,7 @@ always:
 main: $(BUILD_DIR)/$(NAME).out
 
 $(BUILD_DIR)/$(NAME).out: $(OBJ)
-	@$(CXX) $^ -o $@
+	@$(CXX) $^ -o $@ $(CXXLIBS)
 
 $(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp always
 	@$(CXX) $(CXXFLAGS) -c $< -o $@
